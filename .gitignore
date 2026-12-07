@@ -1,0 +1,13 @@
+# runtime logs & state
+logs/
+*.log
+
+# launch state
+*.running.json
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
